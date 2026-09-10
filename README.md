@@ -49,7 +49,7 @@
 ### 📜 Certifications & Auto-Formation
 
 - 🏛️ **Imperial College London (ICL) :** [*Statistical Analysis with R for Public Health Specialization*](https://coursera.org/share/a6521913b00b7a79752bf942ab29b14b)
-- 🏛️ **Johns Hopkins University (JHU) :** [*Biostatistics in Public Health Specialization*](https://coursera.org/verify/f237016f4c2a616b474ae0802b7a89af)
+- 🏛️ **Johns Hopkins University (JHU) :** [*Biostatistics in Public Health Specialization*](https://coursera.org/share/f237016f4c2a616b474ae0802b7a89af)
 - 🏛️ **Imperial College London (ICL) :** [*Epidemiology for Public Health Specialization*](https://coursera.org/share/394da2aa31a5af6b6951e2f36753f36c)
 - 🏛️ **University of Pennsylvania (UPenn) :** [*A Crash Course in Causality: Inferring Causal Effects*](https://coursera.org/share/cd18d244e239e28d8ab96c5e77d8f32c)
 - 🏛️ **University of North Carolina (UNC) :** [*Epidemiology: The Basic Science of Public Health*](https://coursera.org/share/a159c0d8e799f586b2f5e00b716e1a49)
