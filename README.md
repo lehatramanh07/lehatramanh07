@@ -30,7 +30,7 @@
 
 #### 1. 🏥 [ClinMining – Pipeline TALN / NLP d'extraction de données médicales](https://github.com/lehatramanh07/clinmining-pipeline-epidemiologie)
 *   **Technologies :** `Python` (`scispaCy en_ner_bc5cdr_md`, `Regex`, `NegEx`), `R`
-*   **Méthodologie :**Traitement et structuration de 4 999 dossiers médicaux électroniques (DME) non structurés ; application de filtres contextuels (NegEx) pour éliminer les affirmations négatives et extraire les entités médicales (maladies et traitements).
+*   **Méthodologie :** Traitement et structuration de 4 999 dossiers médicaux électroniques (DME) non structurés ; application de filtres contextuels (NegEx) pour éliminer les affirmations négatives et extraire les entités médicales (maladies et traitements).
 
 #### 2. 📊 [Projet RStudio – Vidéos courtes & Stress auto-perçu](https://github.com/lehatramanh07/r-stress-videos-courtes-pss14)
 *   **Technologies :** `RStudio`, `Framaforms` | **Note :** `14,75/20`
