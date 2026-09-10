@@ -20,7 +20,7 @@
 | **Analyse de données & Stats** | `R` (Analyse de survie, modèles de Cox, Régression linéaire/logistique multiple, ANOVA, t-test, Spearman), `Biostatistique` |
 | **Programmation & TALN/NLP** | `Python` (scispaCy, NegEx, Regex pour le traitement des Dossiers Médicaux Électroniques/DME) |
 | **Visualisation de données** | `Power BI`, `Power Query`, `DAX`, `ggplot2`, Tableaux de bord interactifs |
-| **Méthodologie de recherche** | Revues systématiques (`Protocole PRISMA`), Méthodes quantitatives & qualitatives, Entretiens semi-directifs |
+| **Méthodologie de recherche** | Méthodes quantitatives (études corrélationnelles, plans expérimentaux), Méthodes qualitatives (entretiens semi-directifs, codage de verbatims) |
 | **Inférence causale (Notions)** | `DAGs` (Graphes Acycliques Dirigés), `Appariement par score de propension` |
 | **Outils & Collaboration** | `RStudio`, `Git / GitHub`, `Framaforms` |
 
