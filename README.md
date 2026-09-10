@@ -8,7 +8,7 @@
 - 🎓 Actuellement en **Licence 3 de Psychologie** à l'**Université de Bordeaux**.
 - 🎯 En réorientation stratégique vers la **Santé Publique, l'Épidémiologie Analytique et la Biostatistique**.
 - 🧪 Passionnée par l'utilisation de **R, Python (NLP)** et de la **Modélisation Statistique** pour analyser les données de santé en vie réelle (RWD).
-- 📜 Titulaire de 6 spécialisations internationales en biostatistique, épidémiologie et inférence causale (**Imperial College London**, **Johns Hopkins University**, **UPenn**, **UNC**, **Réseau Pasteur**).
+- 📜 Titulaire de 5 spécialisations internationales en biostatistique, épidémiologie et inférence causale (**Imperial College London**, **Johns Hopkins University**, **UPenn**, **UNC**).
 - 💼 À la recherche d'un **Stage d'observation et de recherche (100h)** en Santé Publique / Épidémiologie.
 
 ---
