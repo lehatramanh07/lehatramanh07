@@ -34,11 +34,11 @@
 
 #### 2. 📊 [Projet RStudio – Vidéos courtes & Stress auto-perçu](https://github.com/lehatramanh07/r-stress-videos-courtes-pss14)
 *   **Technologies :** `RStudio`, `Framaforms` | **Note :** `14,75/20`
-*   **Méthodologie :** Étude corrélationnelle transversale auprès de $N=52$ étudiants. Utilisation de l'échelle de stress PSS-14 et du test non paramétrique de Spearman ($r = -0,32, p = 0,019$) pour évaluer l'impact du visionnage de vidéos courtes sur le stress perçu.
+*   **Méthodologie :** Étude corrélationnelle transversale auprès de $N=52$ étudiants (échelle de stress PSS-14). Corrélation de Spearman (normalité non respectée) : pas d'association significative entre le temps de visionnage de vidéos courtes et le stress perçu ($\rho = 0,082, p = 0,564$). Analyse exploratoire : association négative entre l'âge et le stress perçu ($r = -0,32, p = 0,019$).
 
 #### 3. 🧪 [Projet RStudio – Désirabilité Sociale & Estime de Soi](https://github.com/lehatramanh07/estime-soi-anonymat-desirabilite)
 *   **Technologies :** `RStudio` (`car`, `psych`, `effsize`) | **Note :** `15,00/20`
-*   **Méthodologie :** Plan expérimental factoriel $2 \times 2$ ($N=60$). Tests t de Student pour échantillons indépendants, évaluation de la cohérence interne ($\alpha$ de Cronbach) et calcul de la taille d'effet ($d$ de Cohen $= -0,46$) à partir des échelles de Rosenberg (RSES) et de Marlowe-Crowne.
+*   **Méthodologie :** Plan quasi-expérimental factoriel $2 \times 2$ ($N=60$). Tests t de Student pour échantillons indépendants, évaluation de la cohérence interne ($\alpha$ de Cronbach) et calcul de la taille d'effet ($d$ de Cohen $= -0,46$) à partir des échelles de Rosenberg (RSES) et de Marlowe-Crowne.
 
 #### 4. 🧠 [Projet Qualitatif – Santé Mentale en Milieu Organisationnel](https://github.com/lehatramanh07/culture-org-bienetre-travail)
 *   **Technologies :** Méthodologie qualitative, Codage de verbatims | **Note :** `16,80/20`
