@@ -2,8 +2,6 @@
 
 Étudiante en L3 de Psychologie à l'Université de Bordeaux, je me réoriente vers la **santé publique et l'épidémiologie**. Ce qui m'intéresse : mesurer correctement des variables psychologiques en santé, et les analyser avec des méthodes quantitatives rigoureuses.
 
-À la recherche d'un stage d'observation et de recherche (100 h) en santé publique ou en épidémiologie.
-
 ## Projets
 
 | Projet | Question | Méthodes | Outils |
